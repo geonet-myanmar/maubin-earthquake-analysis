@@ -1,0 +1,6 @@
+# regenerable downloads (scripts/01_fetch_data.py)
+data/raw/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

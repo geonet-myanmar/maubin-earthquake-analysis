@@ -1,0 +1,22 @@
+﻿station_place,station_place_mm,data_source,phase,distance_from_trial_epicentre_km,arrival_MMT,seconds_after_10_30_00_MMT,residual_s,assumed_uncertainty_s,note
+Twante,တွံတေး,GSM,P,30,10:30:41.19,41.19,-0.27,0.34,
+Insein,အင်းစိန်,GSM,P,47,10:30:44.19,44.19,0.02,0.32,
+Hlaing,လှိုင်,Other source,P,50,10:30:44.41,44.41,-0.14,0.32,distance rounded to 5 km
+Sanchaung,စမ်းချောင်း,GSM,P,49,10:30:44.61,44.61,0.05,0.32,
+Kamaryut,ကမာရွတ်,GSM,P,50,10:30:44.67,44.67,0.03,0.32,
+High-rise 16th floor,အထပ်မြင့် ၁၆ လွှာ,GSM,P,50,10:30:44.57,44.57,-0.09,0.32,
+Mayangone,မရမ်းကုန်း,Other source,P,50,10:30:44.42,44.42,-0.3,0.32,distance rounded to 5 km
+Dagon-1,ဒဂုံ-၁,Other source,P,50,10:30:44.78,44.78,-0.05,0.32,distance rounded to 5 km
+Dagon-2,ဒဂုံ-၂,Other source,P,50,10:30:44.74,44.74,-0.16,0.32,distance rounded to 5 km
+Mingalartaungnyunt,မင်္ဂလာတောင်ညွန့်,GSM,P,54,10:30:45.77,45.77,0.32,0.32,
+Mingaladon (CS01),မင်္ဂလာဒုံ (CS01),GSM,P,56,10:30:45.97,45.97,0.33,0.33,
+Pathein,ပုသိမ်,Other source,P,100,10:30:53.56,53.56,0.52,0.6,distance rounded to 5 km
+Bago,ပဲခူး,Other source,P,105,10:30:53.37,53.37,-0.34,0.6,distance rounded to 5 km
+Payagyi,ဘုရားကြီး,GSM,P,113,10:30:54.95,54.95,-0.03,0.61,
+Nay Pyi Taw,နေပြည်တော်,Other source,P,335,10:31:22.71,82.71,-0.24,1.2,distance rounded to 5 km
+Nyaung-U,ညောင်ဦး,Other source,P,495,10:31:43.75,103.75,1.2,1.5,distance rounded to 5 km
+Twante,တွံတေး,GSM,S,30,10:30:47.20,47.2,0.77,1.0,
+Pathein,ပုသိမ်,Other source,S,100,10:31:06.66,66.66,0.18,1.0,distance rounded to 5 km
+Payagyi,ဘုရားကြီး,GSM,S,113,10:31:11.30,71.3,1.46,1.5,
+Nay Pyi Taw,နေပြည်တော်,Other source,S,335,10:32:00.30,120.3,-0.19,2.0,distance rounded to 5 km
+Nyaung-U,ညောင်ဦး,Other source,S,495,10:32:36.10,156.1,0.39,2.5,distance rounded to 5 km

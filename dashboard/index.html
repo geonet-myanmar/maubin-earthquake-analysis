@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M4.7 Maubin–Twante earthquake, 19 Dec 2026 · GSM-MCSN instrumental analysis</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div>
+      <h1>M4.7 Maubin–Twante earthquake · 19 Dec 2026, 10:30 MMT</h1>
+      <div class="sub">GSM-MCSN instrumental release + MIMU GIS + open data · analysis dashboard</div>
+    </div>
+    <nav>
+      <a href="#overview">Overview</a><a href="#source">Source</a><a href="#motion">Ground motion</a>
+      <a href="#buildings">Buildings &amp; site</a><a href="#felt">Felt reports</a><a href="#exposure">Exposure</a>
+      <a href="#context">Context</a><a href="#methods">Methods</a>
+    </nav>
+    <button class="theme" id="themeBtn" type="button" aria-label="Toggle dark mode">Theme</button>
+  </div>
+</header>
+
+<main>
+<section id="overview">
+  <div class="tiles" id="tiles"></div>
+  <div class="findings">
+    <h2>Key findings</h2>
+    <ol id="findings"></ol>
+  </div>
+</section>
+
+<section id="source">
+  <h2>1 · Source: location, timing and magnitude</h2>
+  <p class="lede">Four agency solutions, the GSM-MCSN phase picks (16 P, 5 S) and station local magnitudes (14 stations).</p>
+  <div class="grid g32">
+    <div class="card">
+      <h3>Epicentre solutions and stations</h3>
+      <p class="note">GSM-MCSN trial epicentre shown with its 4 km (N-S) × 3 km (E-W) uncertainty ellipse. Station positions are approximate (≈1 km); analysis uses the published distances.</p>
+      <div class="legend" id="lgSrc"></div>
+      <div id="mapSource" class="map"></div>
+    </div>
+    <div class="card">
+      <h3>Agency solutions</h3>
+      <p class="note">Offset is measured from the DMH official epicentre.</p>
+      <div id="tblEpi"></div>
+      <dl class="kv" id="srcKv" style="margin-top:12px"></dl>
+    </div>
+  </div>
+  <div class="grid g3" style="margin-top:14px">
+    <div class="card">
+      <h3>Travel times (P and S)</h3>
+      <p class="note" id="ttNote"></p>
+      <div class="legend" id="lgTT"></div>
+      <div id="chTT"></div>
+      <details class="tv"><summary>Table view</summary><div class="scroll" id="tvTT"></div></details>
+    </div>
+    <div class="card">
+      <h3>Wadati diagram</h3>
+      <p class="note" id="wadNote"></p>
+      <div id="chWad"></div>
+      <details class="tv"><summary>Table view</summary><div class="scroll" id="tvWad"></div></details>
+    </div>
+    <div class="card">
+      <h3>Local magnitude by station</h3>
+      <p class="note" id="mlNote"></p>
+      <div class="legend" id="lgML"></div>
+      <div id="chML"></div>
+      <details class="tv"><summary>Table view</summary><div class="scroll" id="tvML"></div></details>
+    </div>
+  </div>
+</section>
+
+<section id="motion">
+  <h2>2 · Ground motion vs. prediction</h2>
+  <p class="lede" id="gmLede"></p>
+  <div class="grid g2">
+    <div class="card">
+      <h3>Peak ground motion vs. distance</h3>
+      <div class="mapctl"><span class="seg" id="segIMT"><button data-v="PGV" class="on">PGV (mm/s)</button><button data-v="PGA">PGA (mg)</button></span>
+        <span class="seg" id="segVs"><button data-v="300" class="on">Vs30 300</button><button data-v="180">Vs30 180</button></span></div>
+      <div class="legend" id="lgGM"></div>
+      <div id="chGM"></div>
+      <p class="src">Curves: equal-weight BSSA14 + CY14, M4.6, depth 10 km (OpenQuake, from the maubin-earthquake-dashboard repo). Horizontal geometric mean shown; vertical-only stations omitted. Curves stop at 200 km.</p>
+    </div>
+    <div class="card">
+      <h3>Building and site amplification of PGV</h3>
+      <p class="note" id="ampNote"></p>
+      <div class="legend" id="lgAmp"></div>
+      <div id="chAmp"></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3>Station table</h3>
+    <p class="note">Click a column heading to sort. MMI uses Worden et al. (2012) on the max-component PGV, the same convention as the release. Residual: ln(observed / predicted).</p>
+    <div class="scroll" id="tblSta"></div>
+  </div>
+</section>
+
+<section id="buildings">
+  <h2>3 · Buildings and site response (5% damped PSA)</h2>
+  <p class="lede" id="bldLede"></p>
+  <div class="grid g2">
+    <div class="card">
+      <h3>Response spectra: building record vs. Yangon free-field</h3>
+      <div class="mapctl"><span class="seg" id="segBld"></span></div>
+      <div class="legend" id="lgSpec"></div>
+      <div id="chSpec"></div>
+      <details class="tv"><summary>Table view</summary><div class="scroll" id="tvSpec"></div></details>
+    </div>
+    <div class="card">
+      <h3>Spectral ratio: the building's own period</h3>
+      <p class="note" id="ratioNote"></p>
+      <div class="legend" id="lgRatio"></div>
+      <div id="chRatio"></div>
+    </div>
+  </div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <h3>Estimated fundamental periods</h3>
+      <p class="note">Peak of the horizontal spectral ratio, refined by a parabolic fit in log T. Storey estimates use three rules of thumb; the local rule is calibrated on the 16-storey building.</p>
+      <div id="tblBld"></div>
+      <div class="callout" id="bandNote"></div>
+    </div>
+    <div class="card">
+      <h3>Site period from spectral H/V (free-field stations)</h3>
+      <p class="note">Peak of horizontal / vertical PSA compared with the release's dominant horizontal frequency (as a period). Both point to a soft-sediment resonance at about 0.7–1.4 s.</p>
+      <div class="legend" id="lgHV"></div>
+      <div id="chHV"></div>
+      <details class="tv"><summary>Table view</summary><div class="scroll" id="tvHV"></div></details>
+    </div>
+  </div>
+</section>
+
+<section id="felt">
+  <h2>4 · Felt reports</h2>
+  <p class="lede" id="feltLede"></p>
+  <div class="grid g23">
+    <div class="card">
+      <h3>Felt by floor level</h3>
+      <p class="note" id="floorNote"></p>
+      <div class="legend" id="lgFloor"></div>
+      <div id="chFloor"></div>
+      <div class="callout" id="feltVsInst"></div>
+    </div>
+    <div class="card">
+      <h3>Reports by township (MIMU adm3)</h3>
+      <p class="note">Fill: share of reports that felt the event (felt or weakly felt). The label gives the number of reports. 20 of the 44 reports did not state a floor and 2 gave no township.</p>
+      <div class="legend" id="lgFeltMap"></div>
+      <div id="mapFelt" class="map"></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3>All felt reports</h3>
+    <div class="scroll" id="tblFelt"></div>
+  </div>
+</section>
+
+<section id="exposure">
+  <h2>5 · Calibrated shaking map and exposure</h2>
+  <p class="lede" id="expLede"></p>
+  <div class="grid g32">
+    <div class="card">
+      <h3>Modelled intensity (MMI) with MIMU townships and facilities</h3>
+      <div class="mapctl">
+        <span>Epicentre</span><span class="seg" id="segScen"><button data-v="DMH" class="on">DMH</button><button data-v="GSM-MCSN">GSM-MCSN</button><button data-v="USGS">USGS</button></span>
+        <label><input type="checkbox" id="lyHealth" checked> Health facilities</label>
+        <label><input type="checkbox" id="lyBridge"> Bridges</label>
+        <label><input type="checkbox" id="lyTown" checked> Towns</label>
+        <label><input type="checkbox" id="lySta" checked> Stations</label>
+      </div>
+      <div class="mapctl"><div class="mmi-legend" id="mmiLegend"></div><div class="legend" id="lgExpMap" style="margin:0"></div></div>
+      <div id="mapExp" class="map tall"></div>
+      <p class="src">MMI from Worden et al. (2012) PGV; PGV = BSSA14/CY14 median at slope-proxy Vs30 × exp(event term) calibrated on 8 GSM-MCSN free-field stations. Population: WorldPop 2020 (30″ grid).</p>
+    </div>
+    <div class="card">
+      <h3>Population by modelled intensity</h3>
+      <p class="note" id="popNote"></p>
+      <div id="chPop"></div>
+      <h3 style="margin-top:14px">MIMU assets by intensity (DMH scenario)</h3>
+      <div id="tblAssets"></div>
+      <div class="callout">MMI III–IV means light shaking. Damage is not expected, but people in upper floors and soft-soil areas notice it clearly. Use the facility lists for reassurance checks, not damage triage.</div>
+    </div>
+  </div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <h3>Townships ranked by population in the MMI ≥ III zone</h3>
+      <div class="scroll" id="tblTs"></div>
+    </div>
+    <div class="card">
+      <h3>Health facilities and bridges in the highest-intensity zone</h3>
+      <p class="note">MIMU health facilities (2020) and bridges, sorted by modelled MMI (DMH scenario).</p>
+      <div class="scroll" id="tblFac"></div>
+    </div>
+  </div>
+</section>
+
+<section id="context">
+  <h2>6 · Seismotectonic context</h2>
+  <p class="lede" id="ctxLede"></p>
+  <div class="grid g32">
+    <div class="card">
+      <h3>USGS seismicity (M ≥ 3.5, within 300 km) and GEM active faults</h3>
+      <div class="legend" id="lgCtx"></div>
+      <div id="mapCtx" class="map tall"></div>
+    </div>
+    <div class="card">
+      <h3>Earlier events within 50 km</h3>
+      <div id="tblNear"></div>
+      <h3 style="margin-top:14px">Largest events within 300 km</h3>
+      <div id="tblBig"></div>
+      <h3 style="margin-top:14px">Nearest mapped active faults</h3>
+      <div id="tblFault"></div>
+    </div>
+  </div>
+</section>
+
+<section id="methods">
+  <h2>7 · Methods, caveats and data</h2>
+  <div class="grid g2">
+    <div class="card" id="methodsCard"></div>
+    <div class="card" id="dataCard"></div>
+  </div>
+</section>
+</main>
+<footer id="foot"></footer>
+<div id="tip" role="tooltip"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

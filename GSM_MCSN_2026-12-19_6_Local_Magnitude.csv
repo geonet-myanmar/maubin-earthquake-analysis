@@ -1,0 +1,15 @@
+﻿station_place,data_source,distance_from_trial_epicentre_km,ML,used_in_mean,note
+Twante,GSM,30,4.9,yes,
+Insein,GSM,47,4.78,yes,
+Hlaing,Other source,50,4.66,yes,
+Sanchaung,GSM,49,5.18,no,building response
+Kamaryut,GSM,50,5.3,no,building response
+High-rise ground floor,GSM,50,4.61,yes,
+High-rise 16th floor,GSM,50,5.22,no,building response
+Dagon-2,Other source,50,4.77,yes,
+Botahtaung,Other source,55,4.97,yes,
+Mingalartaungnyunt,GSM,54,5.46,no,building response
+Mingaladon (RS3D),GSM,56,4.94,yes,
+Mingaladon (CS01),GSM,56,4.96,yes,
+Payagyi,GSM,113,4.97,yes,
+Nay Pyi Taw,Other source,335,4.32,yes,

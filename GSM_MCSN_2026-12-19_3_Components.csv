@@ -1,0 +1,46 @@
+﻿station_place,data_source,record_type,component,sensor,PGV_mm_s,PGA_mg,signal_to_noise,duration_D5_95_s,data_gap
+Twante,GSM,ground,vertical,velocity,0.9238,1.731,48.9,58.1,yes
+Twante,GSM,ground,E-W,accelerometer,2.0066,3.3,9.6,63.0,yes
+Twante,GSM,ground,N-S,accelerometer,2.4759,2.97,9.7,67.2,yes
+Insein,GSM,ground,E-W,velocity,0.944,1.39,55.5,67.4,no
+Insein,GSM,ground,N-S,velocity,1.1286,1.332,61.1,67.5,no
+Insein,GSM,ground,vertical,velocity,1.441,2.524,53.8,68.9,no
+Hlaing,Other source,ground,E-W,velocity,0.6962,0.616,70.0,78.5,no
+Hlaing,Other source,ground,N-S,velocity,0.7261,0.615,76.6,81.5,no
+Hlaing,Other source,ground,vertical,velocity,0.644,1.632,44.7,83.5,no
+Mayangone,Other source,ground,vertical,velocity,0.5792,1.179,14.5,82.9,no
+High-rise ground floor,GSM,ground,E-W,velocity,0.5866,0.675,66.9,69.9,yes
+High-rise ground floor,GSM,ground,N-S,velocity,0.5922,0.969,26.0,72.3,yes
+High-rise ground floor,GSM,ground,vertical,velocity,0.565,1.029,12.0,76.5,yes
+Dagon-1,Other source,ground,vertical,velocity,0.4373,0.558,54.4,77.5,no
+Dagon-2,Other source,ground,E-W,velocity,1.1317,0.758,120.3,82.0,no
+Dagon-2,Other source,ground,N-S,velocity,0.8617,0.652,123.1,87.4,no
+Dagon-2,Other source,ground,vertical,velocity,0.7684,0.735,95.4,73.6,no
+Botahtaung,Other source,ground,E-W,velocity,1.2668,0.855,46.6,95.5,no
+Botahtaung,Other source,ground,N-S,velocity,1.5248,1.215,46.9,77.0,no
+Botahtaung,Other source,ground,vertical,velocity,0.4662,0.864,2.8,87.6,no
+Mingaladon (RS3D),GSM,ground,E-W,velocity,1.8473,1.374,72.4,64.9,yes
+Mingaladon (RS3D),GSM,ground,N-S,velocity,0.8221,0.802,25.3,82.8,yes
+Mingaladon (RS3D),GSM,ground,vertical,velocity,0.428,0.537,5.3,85.1,yes
+Mingaladon (CS01),GSM,ground,E-W,velocity,2.0896,1.411,66.7,75.6,no
+Mingaladon (CS01),GSM,ground,N-S,velocity,0.8673,1.357,23.7,82.7,no
+Mingaladon (CS01),GSM,ground,vertical,velocity,0.6976,1.589,7.2,90.8,no
+Payagyi,GSM,ground,E-W,velocity,0.4801,0.415,51.5,87.2,no
+Payagyi,GSM,ground,N-S,velocity,0.419,0.465,44.6,86.0,no
+Payagyi,GSM,ground,vertical,velocity,0.1636,0.261,9.2,100.6,no
+Nay Pyi Taw,Other source,ground,E-W,velocity,0.0147,0.019,7.1,70.1,no
+Nay Pyi Taw,Other source,ground,N-S,velocity,0.0172,0.029,8.2,69.2,no
+Nay Pyi Taw,Other source,ground,vertical,velocity,0.0096,0.014,7.2,76.7,no
+Kamaryut,GSM,building response likely,vertical,velocity,1.4174,3.854,35.8,80.6,no
+Kamaryut,GSM,building response likely,E-W,accelerometer,2.6039,2.261,12.6,75.5,no
+Kamaryut,GSM,building response likely,N-S,accelerometer,2.8142,2.637,12.4,84.7,no
+Kamaryut,GSM,building response likely,vertical,accelerometer,1.6565,4.405,4.8,119.1,no
+Sanchaung,GSM,building response likely,E-W,velocity,2.7771,4.403,34.8,55.9,no
+Sanchaung,GSM,building response likely,N-S,velocity,2.8221,4.132,40.3,47.7,no
+Sanchaung,GSM,building response likely,vertical,velocity,1.234,2.524,45.1,60.2,no
+High-rise 16th floor,GSM,building response likely,vertical,velocity,0.8339,2.146,61.9,82.8,no
+High-rise 16th floor,GSM,building response likely,E-W,accelerometer,2.4443,1.414,10.1,106.8,no
+High-rise 16th floor,GSM,building response likely,N-S,accelerometer,2.9148,1.84,14.1,115.7,no
+Mingalartaungnyunt,GSM,building response likely,vertical,velocity,0.5116,0.845,7.4,81.5,no
+Mingalartaungnyunt,GSM,building response likely,E-W,accelerometer,3.8764,3.237,17.8,89.1,no
+Mingalartaungnyunt,GSM,building response likely,N-S,accelerometer,3.6031,3.146,12.7,70.9,no

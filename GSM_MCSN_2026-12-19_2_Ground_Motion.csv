@@ -1,0 +1,17 @@
+﻿station_place,station_place_mm,data_source,record_type,distance_from_DMH_epicentre_km,PGV_max_component_mm_s,PGA_max_component_mg,PGV_horizontal_geomean_mm_s,PGA_horizontal_geomean_mg,duration_D5_95_horizontal_s,MMI_estimate_from_PGV,dominant_horizontal_freq_Hz,relative_PGV_highrise_ground_is_1,note
+Twante,တွံတေး,GSM,ground,35,2.476,3.3,2.229,3.13,65,2.9,0.71,2.1,short data gaps
+Insein,အင်းစိန်,GSM,ground,50,1.441,2.52,1.032,1.36,67,2.5,1.03,1.6,
+Hlaing,လှိုင်,Other source,ground,55,0.726,1.63,0.711,0.62,80,2.1,0.85,1.2,distance rounded to 5 km
+Mayangone,မရမ်းကုန်း,Other source,ground,55,0.579,1.18,,,,2.0,,,distance rounded to 5 km; vertical only; horizontal too noisy
+High-rise ground floor,အထပ်မြင့် မြေညီထပ်,GSM,ground,54,0.592,1.03,0.589,0.81,71,2.0,0.7,1.0,short data gaps
+Dagon-1,ဒဂုံ-၁,Other source,ground,55,0.437,0.56,,,,1.8,,,distance rounded to 5 km; vertical only; horizontal too noisy
+Dagon-2,ဒဂုံ-၂,Other source,ground,55,1.132,0.76,0.987,0.7,85,2.4,0.77,1.7,distance rounded to 5 km; nominal response; horizontal PGV may be 0.77-0.99
+Botahtaung,ဗိုလ်တထောင်,Other source,ground,60,1.525,1.21,1.39,1.02,86,2.6,1.03,2.6,distance rounded to 5 km; nominal response; location and clock not verified
+Mingaladon (RS3D),မင်္ဂလာဒုံ (RS3D),GSM,ground,59,1.847,1.37,1.232,1.05,74,2.7,0.8,2.4,data gap over P and early S; vertical is a minimum
+Mingaladon (CS01),မင်္ဂလာဒုံ (CS01),GSM,ground,59,2.09,1.59,1.346,1.38,79,2.8,0.96,2.6,response and orientation calibrated
+Payagyi,ဘုရားကြီး,GSM,ground,114,0.48,0.47,0.449,0.44,87,1.8,,,
+Nay Pyi Taw,နေပြည်တော်,Other source,ground,335,0.017,0.03,0.016,0.02,70,1.0,,,distance rounded to 5 km
+Kamaryut,ကမာရွတ်,GSM,building response likely,54,2.814,4.4,2.707,2.44,80,3.0,1.27,4.6,
+Sanchaung,စမ်းချောင်း,GSM,building response likely,53,2.822,4.4,2.8,4.27,52,3.0,1.82,4.7,
+High-rise 16th floor,အထပ်မြင့် ၁၆ လွှာ,GSM,building response likely,54,2.915,2.15,2.669,1.61,111,3.0,0.82,4.5,
+Mingalartaungnyunt,မင်္ဂလာတောင်ညွန့်,GSM,building response likely,59,3.876,3.24,3.737,3.19,80,3.2,1.23,7.1,
